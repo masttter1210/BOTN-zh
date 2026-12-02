@@ -1,0 +1,13 @@
+LIBRARY xinput1_3
+EXPORTS
+    XInputGetState @1
+    XInputSetState @2
+    XInputGetCapabilities @3
+    XInputEnable @4
+    XInputGetDSoundAudioDeviceGuids @5
+    XInputGetBatteryInformation @6
+    XInputGetKeystroke @7
+    XInputGetStateEx @100 NONAME
+    XInputWaitForGuideButton @101 NONAME
+    XInputCancelGuideButtonWait @102 NONAME
+    XInputPowerOffController @103 NONAME
